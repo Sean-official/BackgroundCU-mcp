@@ -1,0 +1,9 @@
+# Replace C:/path/to/BackgroundCU-mcp with this checkout's absolute path.
+# Optional launch shortcuts. The attached catalog only enables the test fixture.
+# Packaged Windows Codex. For an unpackaged host use --codex-host with its absolute executable path.
+[mcp_servers.background_cu]
+command = "C:/path/to/BackgroundCU-mcp/.venv/Scripts/python.exe"
+args = ["-X", "utf8", "-m", "background_cu_mcp", "--win32", "--isolated-profile", "--state-dir", "C:/path/to/BackgroundCU-mcp/.runtime/win32", "--catalog", "C:/path/to/BackgroundCU-mcp/config/applications.json", "--execution-lock", "C:/path/to/BackgroundCU-mcp/.runtime/execution.lock", "--codex-package-family", "OpenAI.Codex_2p2nqsd0c76g0"]
+cwd = "C:/path/to/BackgroundCU-mcp"
+startup_timeout_sec = 15
+tool_timeout_sec = 45

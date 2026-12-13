@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.25,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "background-cu-mcp"
+version = "0.2.0"
+description = "A minimal, application-independent background computer-use MCP"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11,<3.13"
+dependencies = ["mcp==2.3.0", "Pillow>=10,<13", "psutil>=5.9,<8; sys_platform == 'win32'", "pywin32>=311,<400; sys_platform == 'win32'"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+background-cu-mcp = "background_cu_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/background_cu_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

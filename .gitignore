@@ -1,0 +1,33 @@
+# Local configuration, state and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
+*.pfx
+AccessKey*.csv
+.runtime/
+.cache/
+*.sqlite*
+*.db
+*.log
+# Python environments and build outputs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+# Editors
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.codex/
+.codegraph/
